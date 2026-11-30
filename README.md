@@ -25,9 +25,9 @@ The logo combines elements inspired by İsmayıllı's identity, nature, geograph
 
 **Ilgar Ibrahimli**
 
-## YEAR:
+## DATE:
 
-**2026**
+**30-11-2026**
 
 ## Project:
 
